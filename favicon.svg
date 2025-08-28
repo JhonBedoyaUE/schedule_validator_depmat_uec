@@ -1,0 +1,36 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle -->
+  <circle cx="16" cy="16" r="15" fill="#3B82F6" stroke="#1E40AF" stroke-width="1"/>
+  
+  <!-- Calendar -->
+  <rect x="6" y="8" width="20" height="16" rx="2" fill="white" stroke="#E2E8F0" stroke-width="0.5"/>
+  
+  <!-- Calendar header -->
+  <rect x="6" y="8" width="20" height="4" rx="2" fill="#1E40AF"/>
+  
+  <!-- Calendar rings -->
+  <circle cx="9" cy="6" r="0.8" fill="#64748B"/>
+  <circle cx="12" cy="6" r="0.8" fill="#64748B"/>
+  <circle cx="20" cy="6" r="0.8" fill="#64748B"/>
+  <circle cx="23" cy="6" r="0.8" fill="#64748B"/>
+  
+  <!-- Grid lines -->
+  <line x1="7" y1="15" x2="25" y2="15" stroke="#E2E8F0" stroke-width="0.5"/>
+  <line x1="7" y1="18" x2="25" y2="18" stroke="#E2E8F0" stroke-width="0.5"/>
+  <line x1="7" y1="21" x2="25" y2="21" stroke="#E2E8F0" stroke-width="0.5"/>
+  
+  <line x1="11" y1="13" x2="11" y2="23" stroke="#E2E8F0" stroke-width="0.5"/>
+  <line x1="15" y1="13" x2="15" y2="23" stroke="#E2E8F0" stroke-width="0.5"/>
+  <line x1="19" y1="13" x2="19" y2="23" stroke="#E2E8F0" stroke-width="0.5"/>
+  <line x1="23" y1="13" x2="23" y2="23" stroke="#E2E8F0" stroke-width="0.5"/>
+  
+  <!-- Schedule blocks -->
+  <rect x="8" y="14" width="2" height="1" fill="#3B82F6"/>
+  <rect x="12" y="16" width="2" height="1" fill="#8B5CF6"/>
+  <rect x="16" y="14" width="2" height="2" fill="#EF4444"/>
+  <rect x="20" y="17" width="2" height="1" fill="#F59E0B"/>
+  
+  <!-- Check mark -->
+  <circle cx="24" cy="22" r="3" fill="#10B981" stroke="white" stroke-width="0.5"/>
+  <path d="M22.5 22L23.5 23L25.5 21" stroke="white" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
